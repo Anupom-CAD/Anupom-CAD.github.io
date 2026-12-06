@@ -54,8 +54,8 @@ PROJECTS = [
                   "Blech- und Kunststoffänderungen für neue Marktanforderungen, jede durch Falltest abgesichert."),
         "role": ("R&D mechanical engineer, responsible for the sheet metal and plastic parts",
                  "Entwicklungsingenieur (R&D), verantwortlich für Blech- und Kunststoffteile"),
-        "tools": ("3D/2D CAD, Trumpf TruPunch and TruBend, injection-moulded plastics, drop testing",
-                  "3D/2D-CAD, Trumpf TruPunch und TruBend, Kunststoff-Spritzguss, Falltests"),
+        "tools": ("3D/2D CAD, Trumpf TruPunch and TruBend, injection-moulded and thermoformed plastics, drop testing",
+                  "3D/2D-CAD, Trumpf TruPunch und TruBend, Kunststoff-Spritzguss und Tiefziehen, Falltests"),
         "problem": ("The base design of this light commercial cassette unit came from my predecessors. Market requirements "
                     "and technical developments kept changing, so the sheet metal and plastic parts had to change with them, "
                     "without disturbing mass production.",
@@ -75,7 +75,7 @@ PROJECTS = [
         "figs": [
             ("hexacomb-exploded", ("Exploded view of the cassette unit", "Explosionsdarstellung des Kassettengeräts")),
             ("cassette-casing", ("Sheet metal casing", "Blechgehäuse")),
-            ("cassette-frame", ("Moulded plastic frame", "Kunststoffrahmen (Spritzguss)")),
+            ("cassette-water-pan", ("Thermoformed PS water pan", "Tiefgezogene Wasserwanne aus PS")),
             ("cassette-air-ring", ("Moulded plastic air guide", "Luftführung aus Kunststoff (Spritzguss)")),
         ],
     },
