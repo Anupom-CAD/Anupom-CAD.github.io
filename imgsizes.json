@@ -1,0 +1,192 @@
+{
+ "hexacomb-exploded": [
+  "jpg",
+  1600,
+  860
+ ],
+ "cassette-casing": [
+  "jpg",
+  1386,
+  787
+ ],
+ "cassette-frame": [
+  "jpg",
+  781,
+  635
+ ],
+ "cassette-air-ring": [
+  "jpg",
+  833,
+  535
+ ],
+ "outdoor-unit": [
+  "jpg",
+  750,
+  740
+ ],
+ "outdoor-partition": [
+  "jpg",
+  556,
+  607
+ ],
+ "outdoor-back-panel": [
+  "jpg",
+  495,
+  587
+ ],
+ "outdoor-control-cover": [
+  "jpg",
+  181,
+  619
+ ],
+ "outdoor-side-panel": [
+  "jpg",
+  181,
+  604
+ ],
+ "outdoor-pipes": [
+  "jpg",
+  931,
+  797
+ ],
+ "pilot-production": [
+  "jpg",
+  1200,
+  1600
+ ],
+ "packaging-range": [
+  "jpg",
+  1360,
+  920
+ ],
+ "packaging-base": [
+  "jpg",
+  1396,
+  904
+ ],
+ "packaging-top": [
+  "jpg",
+  1389,
+  890
+ ],
+ "packaging-top-underside": [
+  "jpg",
+  1396,
+  888
+ ],
+ "packaging-cassette": [
+  "jpg",
+  499,
+  847
+ ],
+ "boom-chart": [
+  "png",
+  600,
+  401
+ ],
+ "boom-forces": [
+  "png",
+  475,
+  319
+ ],
+ "boom-stress": [
+  "jpg",
+  1164,
+  547
+ ],
+ "bundling-motors": [
+  "jpg",
+  497,
+  415
+ ],
+ "bundling-vt": [
+  "png",
+  675,
+  585
+ ],
+ "carton-cam": [
+  "png",
+  1056,
+  502
+ ],
+ "carton-frame": [
+  "jpg",
+  867,
+  703
+ ],
+ "carton-spring": [
+  "png",
+  972,
+  574
+ ],
+ "carton-wheel": [
+  "jpg",
+  429,
+  420
+ ],
+ "clutch": [
+  "jpg",
+  604,
+  415
+ ],
+ "conveyor-frame": [
+  "jpg",
+  606,
+  602
+ ],
+ "conveyor": [
+  "jpg",
+  642,
+  642
+ ],
+ "drivetrain": [
+  "jpg",
+  631,
+  522
+ ],
+ "housing": [
+  "jpg",
+  556,
+  627
+ ],
+ "portrait": [
+  "jpg",
+  357,
+  358
+ ],
+ "segment-housing": [
+  "jpg",
+  613,
+  561
+ ],
+ "segment-top": [
+  "jpg",
+  685,
+  290
+ ],
+ "sonotrode-dimensions": [
+  "png",
+  549,
+  356
+ ],
+ "sonotrode-harmonic": [
+  "png",
+  649,
+  206
+ ],
+ "sonotrode-modal": [
+  "jpg",
+  1101,
+  392
+ ],
+ "sonotrode-protocol": [
+  "png",
+  549,
+  755
+ ],
+ "sonotrode-section": [
+  "jpg",
+  746,
+  1543
+ ]
+}
