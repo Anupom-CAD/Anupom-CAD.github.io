@@ -352,8 +352,8 @@ JOBS = [
 
 STUDY = [
     (("2025 to now", "2025 bis heute"),
-     ("M.Sc. Mechanical Engineering & Management, Product Engineering and Management",
-      "M.Sc. Mechanical Engineering & Management, Schwerpunkt Product Engineering and Management"),
+     ("M.Sc. Mechanical Engineering and Management, specialising in Product Engineering and Management",
+      "M.Sc. Mechanical Engineering and Management, Schwerpunkt Product Engineering and Management"),
      ("Hamburg University of Technology (TUHH)", "Technische Universität Hamburg (TUHH)"), []),
     (("2016 to 2020", "2016 bis 2020"),
      ("B.Sc. Mechanical Engineering, final grade 1.40", "B.Sc. Mechanical Engineering, Abschlussnote 1,40"),
@@ -380,10 +380,10 @@ UI = {
     "place": ("Hamburg, Germany", "Hamburg"),
     "lede": ("Mechanical engineer with hands-on R&D experience in CAD design and FEA. I design sheet metal, plastic and "
              "foam parts for mass production and prove with calculation and testing that they work. Currently studying for "
-             "an M.Sc. in Product Engineering and Management at TUHH.",
+             "an M.Sc. in Mechanical Engineering and Management at TUHH.",
              "Maschinenbauingenieur mit Praxiserfahrung in R&D, CAD-Konstruktion und FEM-Simulation. Ich konstruiere Blech-, "
              "Kunststoff- und Schaumteile für die Serienfertigung und weise mit Berechnung und Tests nach, dass sie funktionieren. "
-             "Derzeit M.Sc.-Studium Product Engineering and Management an der TUHH."),
+             "Derzeit M.Sc.-Studium Mechanical Engineering and Management an der TUHH."),
     "see": ("View projects", "Projekte ansehen"),
     "email": ("Email me", "E-Mail schreiben"),
     "hero_alt": ("Exploded CAD view of a ceiling cassette air conditioner Anupom worked on",
@@ -392,11 +392,11 @@ UI = {
     "glance": ("At a glance", "Auf einen Blick"),
     "facts": (
         (("5 years", "in industry: R&D, series production and site work"),
-         ("M.Sc.", "Product Engineering and Management, TUHH, since 2025"),
+         ("M.Sc.", "Mechanical Engineering and Management, TUHH, since 2025"),
          ("1.40", "B.Sc. Mechanical Engineering, HSRW Kleve"),
          ("CAD & FEA", "SolidWorks, Inventor, NX, AutoCAD, ANSYS, MATLAB")),
         (("5 Jahre", "Berufserfahrung: R&D, Serienfertigung und Baustelle"),
-         ("M.Sc.", "Product Engineering and Management, TUHH, seit 2025"),
+         ("M.Sc.", "Mechanical Engineering and Management, TUHH, seit 2025"),
          ("1,40", "B.Sc. Mechanical Engineering, HSRW Kleve"),
          ("CAD & FEM", "SolidWorks, Inventor, NX, AutoCAD, ANSYS, MATLAB")),
     ),
